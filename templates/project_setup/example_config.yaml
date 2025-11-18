@@ -1,0 +1,29 @@
+# Example Project Configuration
+# Copy this file and customize for each new project
+# Then run: python setup_project.py --config your_config.yaml
+
+# Required fields
+client_name: "Acme Corporation"
+project_type: "workflow"  # migration, integration, workflow, or fullstack
+client_email: "john@acmecorp.com"
+
+# Optional client details
+client_contact: "John Smith"
+client_phone: "+1-555-123-4567"
+
+# Optional project details
+project_fee: 4500
+hours_estimated: 30
+rate_type: "project"  # project, hourly
+
+# Optional notes
+notes: |
+  - Client referred by Jane Doe
+  - Priority project - wants completion before Q4
+  - Has existing Zapier automations to review
+
+# Optional custom fields
+custom:
+  industry: "Manufacturing"
+  company_size: "50-100 employees"
+  referral_source: "LinkedIn"

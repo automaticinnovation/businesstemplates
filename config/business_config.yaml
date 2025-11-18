@@ -1,0 +1,182 @@
+# Business Automation Templates - Master Configuration
+# Update this file with your business details after running setup.py
+
+business:
+  name: "Your Business Name"
+  legal_name: "Your Business Legal Name LLC"
+  tagline: "Automation Solutions That Work"
+  website: "https://yourbusiness.com"
+  email: "hello@yourbusiness.com"
+  phone: "+1-555-123-4567"
+  address:
+    street: "123 Business Street"
+    city: "Your City"
+    state: "ST"
+    zip: "12345"
+    country: "USA"
+
+owner:
+  name: "Your Name"
+  email: "you@yourbusiness.com"
+  title: "Founder & Automation Consultant"
+  calendar_link: "https://calendly.com/yourbusiness"
+  linkedin: "https://linkedin.com/in/yourprofile"
+
+branding:
+  primary_color: "#2563EB"  # Blue
+  secondary_color: "#1E40AF"  # Dark Blue
+  accent_color: "#10B981"  # Green
+  text_color: "#1F2937"  # Dark Gray
+  background_color: "#F9FAFB"  # Light Gray
+  font_heading: "Inter"
+  font_body: "Inter"
+  logo_path: "assets/branding/logo.png"
+  logo_dark_path: "assets/branding/logo-dark.png"
+  favicon_path: "assets/branding/favicon.ico"
+
+pricing:
+  hourly_rate: 150
+  day_rate: 1000
+  currency: "USD"
+  currency_symbol: "$"
+  payment_terms: "Net 15"
+  accepted_payments:
+    - "Bank Transfer"
+    - "Credit Card"
+    - "PayPal"
+
+project_types:
+  migration:
+    name: "System Migration"
+    description: "Moving data and workflows between platforms"
+    default_phases:
+      - "Discovery & Planning"
+      - "Data Mapping"
+      - "Migration Development"
+      - "Testing & Validation"
+      - "Deployment"
+      - "Post-Migration Support"
+    typical_duration_weeks: 4
+    base_price: 5000
+
+  integration:
+    name: "System Integration"
+    description: "Connecting multiple systems and automating data flow"
+    default_phases:
+      - "Requirements & API Analysis"
+      - "Integration Design"
+      - "Development"
+      - "Testing"
+      - "Deployment"
+      - "Documentation & Training"
+    typical_duration_weeks: 3
+    base_price: 4000
+
+  workflow:
+    name: "Workflow Automation"
+    description: "Automating business processes and workflows"
+    default_phases:
+      - "Process Discovery"
+      - "Workflow Design"
+      - "Automation Development"
+      - "Testing & Refinement"
+      - "Deployment"
+      - "Training & Handoff"
+    typical_duration_weeks: 2
+    base_price: 3000
+
+  fullstack:
+    name: "Full Stack Automation"
+    description: "Comprehensive automation solution including multiple integrations"
+    default_phases:
+      - "Discovery & Strategy"
+      - "Architecture Design"
+      - "Phase 1 Development"
+      - "Phase 1 Testing"
+      - "Phase 2 Development"
+      - "Phase 2 Testing"
+      - "Integration Testing"
+      - "Deployment"
+      - "Training & Documentation"
+      - "Post-Launch Support"
+    typical_duration_weeks: 8
+    base_price: 12000
+
+integrations:
+  google_drive:
+    enabled: true
+    credentials_path: "config/google_credentials.json"
+    root_folder_id: ""
+
+  email:
+    provider: "smtp"  # smtp, gmail, sendgrid
+    smtp_server: "smtp.gmail.com"
+    smtp_port: 587
+    username: ""
+    # Password should be set via environment variable EMAIL_PASSWORD
+    from_name: "Your Business Name"
+    from_email: "hello@yourbusiness.com"
+
+  project_management:
+    tool: "asana"  # asana, trello, notion
+    api_key_env: "PM_API_KEY"
+    workspace_id: ""
+    default_team_id: ""
+
+  calendar:
+    provider: "google"  # google, outlook
+    calendar_id: "primary"
+
+  crm:
+    tool: "none"  # hubspot, pipedrive, none
+    api_key_env: "CRM_API_KEY"
+
+templates:
+  # Default templates for document generation
+  proposal_template: "templates/discovery_system/proposal_template.md"
+  contract_template: "templates/discovery_system/contract_template.md"
+  invoice_template: "templates/communication_templates/invoice_template.md"
+
+file_structure:
+  # Standard project folder structure
+  project_folders:
+    - "01_Discovery"
+    - "02_Planning"
+    - "03_Development"
+    - "04_Testing"
+    - "05_Deployment"
+    - "06_Documentation"
+    - "07_Client_Communications"
+    - "08_Deliverables"
+
+  development_subfolders:
+    - "scripts"
+    - "configs"
+    - "data"
+    - "logs"
+    - "backups"
+
+defaults:
+  timezone: "America/New_York"
+  date_format: "%Y-%m-%d"
+  datetime_format: "%Y-%m-%d %H:%M"
+  work_hours_per_day: 8
+  work_days_per_week: 5
+
+notifications:
+  email_on_milestone: true
+  email_on_blocker: true
+  weekly_summary: true
+  summary_day: "Friday"
+  summary_time: "17:00"
+
+analytics:
+  track_time: true
+  track_profitability: true
+  export_format: "csv"  # csv, json, xlsx
+
+backup:
+  enabled: true
+  frequency: "daily"
+  retention_days: 30
+  backup_path: "backups/"
